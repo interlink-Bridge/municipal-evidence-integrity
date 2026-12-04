@@ -8,7 +8,9 @@ Diese eigenständige Forschungsvorschau beschreibt ein kommunales Prüfkonzept u
 
 **Research note:** Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit.
 
-**DOI:** [10.5281/zenodo.24826401](https://doi.org/10.5281/zenodo.24826401) (bei Vorbereitung reserviert; erreichbar nach Veröffentlichung).
+**DOI:** [10.5281/zenodo.24826401](https://doi.org/10.5281/zenodo.24826401) – am 4. Dezember 2026 laut Autorin auf Zenodo veröffentlicht.
+
+**Whitepaper auf Zenodo:** [Publikation öffnen](https://zenodo.org/records/24826401).
 
 ## Forschungsstand
 
