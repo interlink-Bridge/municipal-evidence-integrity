@@ -6,20 +6,23 @@ Das Handbuch klärt auf. Das Cockpit dokumentiert. Die Kommune entscheidet.
 
 Diese eigenständige Forschungsvorschau beschreibt ein kommunales Prüfkonzept und die experimentell erprobte Evidence-Integrity-Architektur. Sie enthält nicht das vollständige, noch fachlich zu prüfende RC4-Cockpit.
 
-**Research note:** Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit.
+**DOI der Forschungsnotiz:** [10.5281/zenodo.24826401](https://doi.org/10.5281/zenodo.24826401) – auf Zenodo veröffentlicht (Bestätigung der Autorin). Die DOI bezeichnet den Bericht, nicht eine separate Software-Veröffentlichung.
 
-**DOI:** [10.5281/zenodo.24826401](https://doi.org/10.5281/zenodo.24826401) – am 4. Dezember 2026 laut Autorin auf Zenodo veröffentlicht.
+## Ausprobieren
 
-**Whitepaper auf Zenodo:** [Publikation öffnen](https://zenodo.org/records/24826401).
+`index.html` lokal im Browser öffnen. Sobald GitHub Pages aktiviert ist, steht auch der [Live-Demonstrator](https://interlink-bridge.github.io/municipal-evidence-integrity/) zur Verfügung. Zwei fiktive Prüffälle zeigen HOLD, REVIEW und READY. Ein Klick auf „Fiktive Nachweise laden“ führt zu REVIEW; die getrennte simulierte Vollständigkeitsprüfung führt zu READY. Eine Änderung an einem Prüffeld setzt die simulierte menschliche Prüfung zurück. Das JSON-Protokoll kann heruntergeladen werden. Keine realen Angaben eingeben. Keine Netzwerkverbindungen oder persistente Speicherung im Demo-Code.
 
-## Forschungsstand
-
-Die projektinternen Tests einer synthetischen Änderung dokumentieren kontrollierte Neuaufbauten, SHA-256-Dateiinventare, abgesetzte CMS-Signaturen, unabhängige Verifikation und einen externen RFC-3161-Laborzeitstempel. Die Ausführungsprotokolle berichten über 54 attestierte Evidenzdateien und 81 verifizierte Archiveinträge. Der private Laborbestand wird nicht veröffentlicht.
+- [Forschungsnotiz (PDF)](Evidence_Integrity_Municipal_Decisions_v0_1.pdf) – Englisch mit deutscher Zusammenfassung.
+- [Forschungsnotiz (Markdown)](RESEARCH_NOTE.md) – editierbarer Text.
+- [Demonstrator](index.html) – unabhängiges Lehrbeispiel, keine Umsetzung der vollständigen kryptografischen Infrastruktur.
+- [SHA256SUMS](SHA256SUMS) – Integritätswerte dieser öffentlichen Fassung; keine Signatur oder Vertrauensbescheinigung.
 
 ## Status und Grenzen
 
-**PRODUCTION_ADMISSION = HOLD.** Externe Signiereridentität, TSA-Sperrstatus, qualifizierter eIDAS-Zeitstempel sowie fachliche und rechtliche Produktivfreigabe bleiben offen. Keine Genehmigungsautomatik, keine Rechtsberatung, keine Fristaussetzung.
-
-Das öffentliche Paket mit Whitepaper, eigenständigem synthetischen HTML-Demonstrator und Lizenztexten wird in einem getrennten Folgecommit bereitgestellt. Dieses README ist die öffentliche Projektankündigung, noch nicht der vollständige Dateibestand.
+Die Forschungsnotiz berichtet über projektinterne Tests. Der private Laborbestand wird nicht mitgeliefert; die originalen Ende-zu-Ende-Ergebnisse sind damit nicht öffentlich vollständig reproduzierbar. Keine externe Signiereridentität, keine geprüfte TSA-Sperrinformation, keine qualifizierte eIDAS-Zeitstempelung, keine fachliche oder rechtliche Produktivfreigabe. **PRODUCTION_ADMISSION = HOLD.** Keine Genehmigungsautomatik, keine Rechtsberatung, keine Fristaussetzung.
 
 Fachliche Rückmeldungen zu Nachweisanforderungen, kommunaler Praxis und Governance sind willkommen. Keine echten personenbezogenen, kommunalen oder vertraulichen Dokumente in öffentliche Issues einstellen.
+
+## Lizenz
+
+Eigener Demonstrator-Code: EUPL-1.2 (`LICENSE`). Eigene Dokumentation: CC BY-SA 4.0 (`LICENSE-DOCS.txt`), soweit Rechte bestehen. Der PDF enthält eingebettete DejaVu-Schrift; deren Lizenzhinweis ist separat beigefügt. Keine Lizenzgewährung für private RC4-Bestände oder fremde Rechte. Standards werden nur referenziert.

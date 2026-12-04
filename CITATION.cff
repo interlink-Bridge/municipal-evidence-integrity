@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the research note when referring to this work."
+title: "Evidence Integrity for Municipal Infrastructure Decisions"
+authors:
+  - family-names: Senke
+    given-names: Alexanja
+    affiliation: Interlink Bridge
+version: 0.1.0
+date-released: 2026-12-04
+license: [EUPL-1.2, CC-BY-SA-4.0]
+type: software
+preferred-citation:
+  type: report
+  title: "Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit"
+  authors:
+    - family-names: Senke
+      given-names: Alexanja
+      affiliation: Interlink Bridge
+  year: 2026
+  version: "0.1"
+  doi: "10.5281/zenodo.24826401"

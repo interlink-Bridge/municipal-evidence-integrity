@@ -1,0 +1,17 @@
+Ein Rechenzentrum wird gebaut. Aber wer sichert seinen Rückbau?
+
+Genau solche Fragen müssen Kommunen stellen können, bevor Entscheidungen getroffen werden.
+
+Daraus ist bei Interlink Bridge ein Forschungsprojekt entstanden: „Bevor das Rechenzentrum kommt – 100 Fragen zur kommunalen Entscheidungssicherheit“.
+
+Neben dem Handbuch und dem Offline-Prüfcockpit haben wir eine technische Nachweiskette erprobt: kontrollierte Änderungen, kryptografisch gebundene Evidenz und ein externer RFC-3161-Laborzeitstempel.
+
+Das Handbuch klärt auf. Das Cockpit dokumentiert. Die Kommune entscheidet.
+
+Die vollständige Fassung befindet sich weiterhin in der fachlichen Prüfung. Die öffentliche Forschungsvorschau ist kein amtlicher Prüfkatalog und keine produktive Zertifizierung.
+
+Mich interessiert insbesondere die Perspektive von Bürgermeisterinnen und Bürgermeistern, kommunalen Verwaltungen, Netzbetreibern und kommunalen Spitzenverbänden: Welche Nachweise fehlen in der Praxis am häufigsten?
+
+Forschungsnotiz: https://doi.org/10.5281/zenodo.24826401
+
+#Rechenzentrum #Kommunen #DigitaleSouveränität #Governance #OpenSource

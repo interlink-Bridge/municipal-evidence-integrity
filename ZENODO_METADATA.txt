@@ -1,0 +1,14 @@
+Title: Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit
+Reserved DOI: 10.5281/zenodo.24826401
+Use the existing deposit with this DOI; do not create a second deposit.
+Resource type: Publication / Report
+Creator: Senke, Alexanja
+Affiliation: Interlink Bridge
+Version: 0.1
+Publication date: actual date of deposit (4 December 2026 if published today)
+Language: English (German summary)
+License: CC BY-SA 4.0 (research note only)
+Keywords: municipal governance; data centres; evidence integrity; fail-closed; change control; CMS; RFC 3161; digital sovereignty
+Description:
+This non-peer-reviewed technical research note describes a fail-closed change-control and evidence-attestation workflow for a municipal data-centre assessment cockpit. A synthetic decommissioning-related change was used to examine controlled rebuilds, exact file inventories, SHA-256 binding, detached CMS signatures, independent verification and a separate external RFC 3161 laboratory timestamp. Project-operator execution records report 54 attested evidence files and 81 verified archive entries. The original private archive is not included. External signer identity, TSA revocation status, qualified electronic timestamp status and production admission remain open. No legal or product certification is claimed. The note invites independent domain and technical review.
+Files to upload: Evidence_Integrity_Municipal_Decisions_v0_1.pdf, FONT-NOTICE.txt and LICENSE-DOCS.txt. The software demo belongs in a separate repository.
